@@ -1,0 +1,63 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  color: white;
+}
+
+.items-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px;
+}
+
+.item-card {
+  background-color: #3b4252;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+.item-card:hover {
+  transform: translateY(-5px);
+}
+
+.item-card h2 {
+  margin: 0 0 15px 0;
+  color: #88c0d0;
+  font-size: 1.5rem;
+}
+
+.category-badge {
+  background-color: #5e81ac;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.price {
+  margin: 5px 0;
+  color: #a3be8c;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+h1 {
+  margin-bottom: 30px;
+  color: #88c0d0;
+  font-size: 2.5rem;
+}
